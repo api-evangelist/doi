@@ -72,7 +72,7 @@ The U.S. Department of the Interior (DOI) manages and conserves federal lands an
 
 Everything profiled for Department of Interior is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/doi/](https://apis.io/providers/doi/)** — or go straight to one of the APIs or properties below.
 
-### APIs (55)
+### APIs (78)
 
 - [NPS Data API](https://apis.io/apis/doi/nps-data-api/) — The National Park Service Data API provides authoritative data about NPS sites including parks, alerts, campgrounds, events, visitor centers, news releases,…
 - [USGS Earthquake Hazards Web Services](https://apis.io/apis/doi/usgs-earthquake-hazards-web-services/) — Real-time earthquake data feeds, notifications, and web services providing access to seismic event data including location, magnitude, depth, and related…
@@ -128,7 +128,30 @@ Everything profiled for Department of Interior is published on APIs.io rather th
 - [Department of Interior Instantaneous Values API](https://apis.io/apis/doi/doi-instantaneousvalues-api/) — Real-time instantaneous values
 - [Department of Interior Parks API](https://apis.io/apis/doi/doi-parks-api/) — National parks
 - [Department of Interior Sites API](https://apis.io/apis/doi/doi-sites-api/) — Water-monitoring sites
-- [Department of Interior Visitor Centers API](https://apis.io/apis/doi/doi-visitor-centers-api/) — Visitor centers
+- [Department of Interior Activities API](https://apis.io/apis/doi/doi-activities-api/) — Retrieve categories of activities (astronomy, hiking, wildlife watching, etc.) possible in national parks.
+- [Department of Interior Activities/parks API](https://apis.io/apis/doi/doi-activities-parks-api/) — Retrieve national parks that are related to particular categories of activity (astronomy, hiking, wildlife watching, etc.).
+- [Department of Interior Amenities API](https://apis.io/apis/doi/doi-amenities-api/) — Retrieve the amenity types (accessible restrooms, fire pit, picnic area, etc.) available in national parks.
+- [Department of Interior Amenities/parksplaces API](https://apis.io/apis/doi/doi-amenities-parksplaces-api/) — Retrieve "places" within national parks that have different amenities. (For more about "place" assets, see below.)
+- [Department of Interior Amenities/parksvisitorcenters API](https://apis.io/apis/doi/doi-amenities-parksvisitorcenters-api/) — Retrieve visitor centers within national parks that have different amenities.
+- [Department of Interior Feespasses API](https://apis.io/apis/doi/doi-feespasses-api/) — Retrieve fees and passes information created by national parks and other NPS entities.
+- [Department of Interior Lessonplans API](https://apis.io/apis/doi/doi-lessonplans-api/) — Retrieve lesson plans created by national parks and other NPS entities.
+- [Department of Interior Mapdata/parkboundaries API](https://apis.io/apis/doi/doi-mapdata-parkboundaries-api/) — Retrieve geometry boundaries for park specified by a site code. (e.g. abli)
+- [Department of Interior Multimedia/audio API](https://apis.io/apis/doi/doi-multimedia-audio-api/) — Retrieve metadata relating to audio files created by national parks.
+- [Department of Interior Multimedia/galleries API](https://apis.io/apis/doi/doi-multimedia-galleries-api/) — Retrieve galleries created by national parks and other NPS entities.
+- [Department of Interior Multimedia/galleries/assets API](https://apis.io/apis/doi/doi-multimedia-galleries-assets-api/) — Retrieve gallery assets by unique asset id, or gallery id, etc.
+- [Department of Interior Multimedia/videos API](https://apis.io/apis/doi/doi-multimedia-videos-api/) — Retrieve metadata relating to videos created by national parks.
+- [Department of Interior Newsreleases API](https://apis.io/apis/doi/doi-newsreleases-api/) — Retrieve news releases created by national parks and other NPS entities.
+- [Department of Interior Parkinglots API](https://apis.io/apis/doi/doi-parkinglots-api/) — Retrieve information related to parking lots created by national parks and other NPS entities.
+- [Department of Interior Passportstamplocations API](https://apis.io/apis/doi/doi-passportstamplocations-api/) — Retrieve locations (see "campgrounds", "places", and "visitorcenters") that have national park passport stamps.
+- [Department of Interior People API](https://apis.io/apis/doi/doi-people-api/) — Retrieve articles providing a synopsis of specific people related to national parks.
+- [Department of Interior Places API](https://apis.io/apis/doi/doi-places-api/) — Retrieve articles providing a synopsis of specific places related to national parks.
+- [Department of Interior Roadevents API](https://apis.io/apis/doi/doi-roadevents-api/) — Retrieve information relating to road events by park and/or type of event (incident or workzone)
+- [Department of Interior Thingstodo API](https://apis.io/apis/doi/doi-thingstodo-api/) — Retrieve suggested things to do recommended by and for specific national parks.
+- [Department of Interior Topics API](https://apis.io/apis/doi/doi-topics-api/) — Retrieve categories of topics (American revolution, music, women's history, etc.) relating to national parks.
+- [Department of Interior Topics/parks API](https://apis.io/apis/doi/doi-topics-parks-api/) — Retrieve national parks that are related to particular categories of topics (American revolution, music, women's history, etc.).
+- [Department of Interior Tours API](https://apis.io/apis/doi/doi-tours-api/) — Retrieve tours with stops at the special places, campgrounds, and visitor centers found within national parks.
+- [Department of Interior Visitorcenters API](https://apis.io/apis/doi/doi-visitorcenters-api/) — Retrieve data about National Park Service visitor centers including addresses, contacts, description, hours of operation, etc.
+- [Department of Interior Webcams API](https://apis.io/apis/doi/doi-webcams-api/) — Retrieve metadata about National Park Service streaming and non-streaming web cams.
 
 ### Published properties
 
@@ -138,7 +161,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Doi Agentic Access](https://apis.io/agentic-access/doi/doi-agentic-access/)
+- [Department of Interior Agentic Access](https://apis.io/agentic-access/doi/doi-agentic-access/)
 
 #### JSON Schema (7)
 
@@ -205,36 +228,37 @@ Postman and Open Collection request collections.
 - [USGS Water Data OGC APIs agency-codes monitoring-locations API](https://apis.io/collections/doi/open-doi-monitoring-locations-api/)
 - …and 11 more published on APIs.io
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Department of Interior — jsonschema rules](https://apis.io/rules/doi/doi-jsonschema-spectral-rules/)
+- [Department of Interior API Rules](https://apis.io/rules/doi/doi-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Doi Authentication](https://apis.io/security/doi/doi-authentication/)
-- [Doi Domain Security](https://apis.io/security/doi/doi-domain-security/)
+- [Department of Interior Authentication](https://apis.io/security/doi/doi-authentication/)
+- [Department of Interior Domain Security](https://apis.io/security/doi/doi-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Doi Plans Pricing](https://apis.io/plans/doi/doi-plans-pricing/)
+- [Department of Interior Plans Pricing](https://apis.io/plans/doi/doi-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Doi Rate Limits](https://apis.io/rate-limits/doi/doi-rate-limits/)
+- [Department of Interior Rate Limits](https://apis.io/rate-limits/doi/doi-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Doi Finops](https://apis.io/finops/doi/doi-finops/)
+- [Department of Interior Finops](https://apis.io/finops/doi/doi-finops/)
 
 ## Where to find this API
 
@@ -242,46 +266,55 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.doi.gov/)
 - [Documentation](https://www.doi.gov/ocio/customers/web-services)
+- [Support](https://www.doi.gov/oha/bfs/support)
 - [Blog](https://www.doi.gov/blog)
+- [Privacy policy](https://www.doi.gov/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 29.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 35.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 58.7 |
+| Contract quality | 73.3 |
 | Contract governance | 9.8 |
-| Operational transparency | 5.3 |
-| Developer ergonomics | 23.8 |
-| Access clarity | 7.9 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 6.4 |
 
-**Agent readiness 19.2** — agent-aware
+**Agent readiness 36.5** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | documented (partial credit) |
+| Idempotency | na |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Government & Public Sector
+**Regulatory alignment 10.8** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/doi/](https://apis.io/providers/doi/).
 
