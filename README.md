@@ -265,7 +265,7 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.doi.gov/)
-- [Documentation](https://www.doi.gov/ocio/customers/web-services)
+- [Documentation](https://www.doi.gov/developer)
 - [Support](https://www.doi.gov/oha/bfs/support)
 - [Blog](https://www.doi.gov/blog)
 - [Privacy policy](https://www.doi.gov/privacy)
